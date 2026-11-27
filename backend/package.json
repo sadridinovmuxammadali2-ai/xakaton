@@ -1,0 +1,24 @@
+{
+  "name": "ziyo-backend",
+  "version": "1.0.0",
+  "description": "Ziyo — ta'lim platformasi uchun REST API (Express, JWT, XP/streak, AI repetitor)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "reset-db": "node --env-file-if-exists=.env scripts/reset-db.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "busboy": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^7.9.1",
+    "mongodb-memory-server": "^11.4.0"
+  }
+}
